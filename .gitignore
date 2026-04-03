@@ -1,0 +1,18 @@
+# Virtual environment
+rl_project/
+
+# Model artifacts (large binary files)
+*.zip
+*.joblib
+
+# Dataset (can be regenerated)
+rl_dataset.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp/check output files
+*_output.txt
+check_results*.txt
